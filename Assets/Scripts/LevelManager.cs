@@ -7,6 +7,7 @@ public class LevelManager : MonoBehaviour
     public Transform respawnPoint;
     public Transform respawnPoint2;
     public Transform respawnPoint3;
+    public Transform respawnPoint4;
     public Transform player;
 
     private void Awake()
@@ -25,5 +26,9 @@ public class LevelManager : MonoBehaviour
     public void Respawn3()
     {
        player.position = respawnPoint3.position;
+    }
+    public void Respawn4()
+    {
+        player.position = respawnPoint4.position;
     }
 }

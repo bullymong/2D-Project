@@ -33,6 +33,7 @@ public class grabberscript : MonoBehaviour
                 if (hit.collider != null && hit.collider.tag == "Object")
                 {
                     grabbed = true;
+                    
 
                 }
 

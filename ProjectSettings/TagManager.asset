@@ -8,6 +8,7 @@ TagManager:
   - Hazard2
   - Hazard3
   - Object
+  - HazardWall1
   layers:
   - Default
   - TransparentFX
