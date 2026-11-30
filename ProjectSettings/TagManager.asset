@@ -9,6 +9,10 @@ TagManager:
   - Hazard3
   - Object
   - HazardWall1
+  - HazardWall2
+  - Hazard4
+  - HazardFloor
+  - Object2
   layers:
   - Default
   - TransparentFX

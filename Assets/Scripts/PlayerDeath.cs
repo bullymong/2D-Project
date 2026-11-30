@@ -20,5 +20,14 @@ public class PlayerDeath : MonoBehaviour
         {
             LevelManager.instance.Respawn4();
         }
+        if (collision.gameObject.CompareTag("HazardWall2"))
+        {
+            LevelManager.instance.Respawn5();
+        }
+        if (collision.gameObject.CompareTag("Hazard4"))
+        {
+            LevelManager.instance.Respawn5();
+        }
+       
     }
 }
