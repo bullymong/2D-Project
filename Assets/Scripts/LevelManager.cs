@@ -12,6 +12,8 @@ public class LevelManager : MonoBehaviour
     public Transform respawnPoint6;
     public Transform player;
     public Transform grabbable1;
+    public Transform radSpawnPoint;
+    public Transform radiation;
 
     private void Awake()
     {
@@ -45,5 +47,9 @@ public class LevelManager : MonoBehaviour
     public void ObjectRespawn1()
     {
         grabbable1.position = respawnPoint5.position;
+    }
+    public void RadiationRespawn()
+    {
+        radiation.position = radSpawnPoint.position;
     }
 }

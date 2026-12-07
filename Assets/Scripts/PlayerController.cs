@@ -75,7 +75,6 @@ public class PlayerController : MonoBehaviour
         //Sliding
         if (Input.GetKey("left shift"))
         {
-            Debug.Log("Transition to slide");
             anim.SetTrigger("slide");
             if (speed < maxSpeed)
             {
@@ -86,7 +85,7 @@ public class PlayerController : MonoBehaviour
         }
         else
         {
-            Debug.Log("Transition to idle");
+            //Debug.Log("Transition to idle");
             speed = defaultSpeed;
             anim.SetTrigger("walk");
 

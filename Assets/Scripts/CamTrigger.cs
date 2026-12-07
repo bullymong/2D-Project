@@ -21,5 +21,6 @@ public class CamTrigger : MonoBehaviour
 
             other.transform.position += newPlayerPos;
         }
-    }
+   }
+   
 }
